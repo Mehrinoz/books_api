@@ -15,7 +15,7 @@ SECRET_KEY = 'django-insecure-d^+5)v+@+$&c-_v)o$=yysnh02i@wdcpn8it8q(us^t%(!yrk-
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['mehrinoz.pythonanywhere.com']
+ALLOWED_HOSTS = ['*']
 
 
 
@@ -113,7 +113,10 @@ USE_TZ = True
 # https://docs.djangoproject.com/en/5.2/howto/static-files/
 
 STATIC_URL = 'static/'
-
+STATIC_ROOT = BASE_DIR / 'staticfiles'
+STATICFILES_DIRS = [
+    BASE_DIR / 'static',
+]
 # Media files
 MEDIA_URL = '/media/'
 MEDIA_ROOT = BASE_DIR / 'media'
